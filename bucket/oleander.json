@@ -1,16 +1,16 @@
 {
-    "version": "0.40.0",
+    "version": "0.41.0",
     "description": "oleander CLI: query the lake and run Spark jobs on oleander.",
     "homepage": "https://oleander.dev/docs/cli",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://oleander-cli-releases.s3.amazonaws.com/binaries/v0.40.0/oleander-windows-x64.zip",
-            "hash": "7966fdba04f1268ef23ef7da08833f8b9cc55c7dffacfd1c3bec5aaeef58cc33"
+            "url": "https://oleander-cli-releases.s3.amazonaws.com/binaries/v0.41.0/oleander-windows-x64.zip",
+            "hash": "b87ae72d14e66f894073fcec4b4c8321050e8cfff27ee2781dd43037288c7936"
         },
         "arm64": {
-            "url": "https://oleander-cli-releases.s3.amazonaws.com/binaries/v0.40.0/oleander-windows-arm64.zip",
-            "hash": "fb375096c2150cced61ff28e7f9ab8522fcb2f8f83fb830c727dfa4e70bdc73b"
+            "url": "https://oleander-cli-releases.s3.amazonaws.com/binaries/v0.41.0/oleander-windows-arm64.zip",
+            "hash": "8ea39b4d18c66b6e7700cb3e4244954df85380eda2e0dfb9ac716a88b511e242"
         }
     },
     "bin": "oleander.exe",
